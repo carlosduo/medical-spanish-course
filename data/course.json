@@ -1,0 +1,196 @@
+{
+  "title": "Medical Spanish for Healthcare Workers",
+  "subtitle": "English speakers learning Spanish",
+  "units": [
+    {
+      "id": "anatomy",
+      "unit": "Anatomy",
+      "unitEs": "El cuerpo",
+      "color": "#58cc02",
+      "lessons": [
+        {
+          "title": "Body Parts 1",
+          "terms": [
+            { "en": "head", "es": "la cabeza", "example_es": "Me duele la cabeza.", "bodyPart": "head" },
+            { "en": "arm", "es": "el brazo", "example_es": "Levante el brazo.", "bodyPart": "arm" },
+            { "en": "heart", "es": "el corazón", "example_es": "El corazón late rápido.", "bodyPart": "heart" },
+            { "en": "stomach", "es": "el estómago", "example_es": "Tengo dolor de estómago.", "bodyPart": "stomach" },
+            { "en": "leg", "es": "la pierna", "example_es": "No puedo mover la pierna.", "bodyPart": "leg" }
+          ]
+        },
+        {
+          "title": "Body Parts 2",
+          "terms": [
+            { "en": "lung", "es": "el pulmón", "example_es": "El pulmón está inflamado.", "bodyPart": "lung" },
+            { "en": "hand", "es": "la mano", "example_es": "Tiene la mano hinchada.", "bodyPart": "hand" },
+            { "en": "foot", "es": "el pie", "example_es": "El pie está fracturado.", "bodyPart": "foot" },
+            { "en": "back", "es": "la espalda", "example_es": "Siento dolor en la espalda.", "bodyPart": "back" },
+            { "en": "neck", "es": "el cuello", "example_es": "Tiene rigidez en el cuello.", "bodyPart": "neck" }
+          ]
+        },
+        {
+          "title": "Organs & Systems",
+          "terms": [
+            { "en": "liver", "es": "el hígado", "example_es": "Los análisis muestran problemas en el hígado.", "bodyPart": "liver" },
+            { "en": "kidney", "es": "el riñón", "example_es": "El riñón no funciona bien.", "bodyPart": "kidney" },
+            { "en": "brain", "es": "el cerebro", "example_es": "Necesitamos una tomografía del cerebro.", "bodyPart": "brain" },
+            { "en": "chest", "es": "el pecho", "example_es": "Siento presión en el pecho.", "bodyPart": "chest" },
+            { "en": "shoulder", "es": "el hombro", "example_es": "No puede levantar el hombro.", "bodyPart": "shoulder" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "symptoms",
+      "unit": "Symptoms",
+      "unitEs": "Síntomas",
+      "color": "#ff9600",
+      "lessons": [
+        {
+          "title": "Pain & Discomfort",
+          "terms": [
+            { "en": "pain", "es": "el dolor", "example_es": "¿Dónde siente el dolor?" },
+            { "en": "ache", "es": "el malestar", "example_es": "Tiene malestar general." },
+            { "en": "sharp pain", "es": "dolor agudo", "example_es": "Siente un dolor agudo." },
+            { "en": "chronic pain", "es": "dolor crónico", "example_es": "Padece dolor crónico." },
+            { "en": "swelling", "es": "la hinchazón", "example_es": "Hay hinchazón en la rodilla." }
+          ]
+        },
+        {
+          "title": "Fever & Illness",
+          "terms": [
+            { "en": "fever", "es": "la fiebre", "example_es": "Tiene fiebre de 39 grados." },
+            { "en": "nausea", "es": "la náusea", "example_es": "Siente náuseas desde ayer." },
+            { "en": "vomiting", "es": "el vómito", "example_es": "Ha tenido vómitos tres veces." },
+            { "en": "cough", "es": "la tos", "example_es": "La tos es seca y persistente." },
+            { "en": "fatigue", "es": "la fatiga", "example_es": "Siente mucha fatiga." }
+          ]
+        },
+        {
+          "title": "Describing Symptoms",
+          "terms": [
+            { "en": "dizziness", "es": "el mareo", "example_es": "Tiene mareos al levantarse." },
+            { "en": "shortness of breath", "es": "dificultad para respirar", "example_es": "Tiene dificultad para respirar." },
+            { "en": "rash", "es": "la erupción", "example_es": "Tiene una erupción en el brazo." },
+            { "en": "bleeding", "es": "el sangrado", "example_es": "El sangrado no se detiene." },
+            { "en": "numbness", "es": "el entumecimiento", "example_es": "Siente entumecimiento en los dedos." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "intake",
+      "unit": "Patient Intake",
+      "unitEs": "Admisión",
+      "color": "#1cb0f6",
+      "lessons": [
+        {
+          "title": "Basic Questions",
+          "terms": [
+            { "en": "What is your name?", "es": "¿Cómo se llama?", "example_es": "¿Cómo se llama usted?" },
+            { "en": "How old are you?", "es": "¿Cuántos años tiene?", "example_es": "¿Cuántos años tiene?" },
+            { "en": "What brings you in today?", "es": "¿Qué le trae hoy?", "example_es": "¿Qué le trae por aquí hoy?" },
+            { "en": "When did it start?", "es": "¿Cuándo empezó?", "example_es": "¿Cuándo comenzaron los síntomas?" },
+            { "en": "Where does it hurt?", "es": "¿Dónde le duele?", "example_es": "¿Dónde siente el dolor?" }
+          ]
+        },
+        {
+          "title": "Medical History",
+          "terms": [
+            { "en": "allergies", "es": "las alergias", "example_es": "¿Tiene alguna alergia?" },
+            { "en": "medications", "es": "los medicamentos", "example_es": "¿Qué medicamentos toma?" },
+            { "en": "medical history", "es": "el historial médico", "example_es": "Necesito su historial médico." },
+            { "en": "family history", "es": "los antecedentes familiares", "example_es": "¿Hay antecedentes familiares?" },
+            { "en": "surgery", "es": "la cirugía", "example_es": "¿Ha tenido alguna cirugía?" }
+          ]
+        },
+        {
+          "title": "Vital Signs",
+          "terms": [
+            { "en": "blood pressure", "es": "la presión arterial", "example_es": "Voy a tomar su presión arterial." },
+            { "en": "heart rate", "es": "el pulso", "example_es": "Su pulso está elevado." },
+            { "en": "temperature", "es": "la temperatura", "example_es": "Voy a tomar su temperatura." },
+            { "en": "weight", "es": "el peso", "example_es": "¿Cuál es su peso actual?" },
+            { "en": "oxygen level", "es": "el nivel de oxígeno", "example_es": "Su nivel de oxígeno es bajo." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "medications",
+      "unit": "Medications",
+      "unitEs": "Medicamentos",
+      "color": "#ce82ff",
+      "lessons": [
+        {
+          "title": "Dosage Terms",
+          "terms": [
+            { "en": "pill", "es": "la pastilla", "example_es": "Tome una pastilla cada ocho horas." },
+            { "en": "tablet", "es": "el comprimido", "example_es": "Trague el comprimido con agua." },
+            { "en": "injection", "es": "la inyección", "example_es": "Necesita una inyección de insulina." },
+            { "en": "cream", "es": "la crema", "example_es": "Aplique la crema dos veces al día." },
+            { "en": "drops", "es": "las gotas", "example_es": "Use tres gotas en cada ojo." }
+          ]
+        },
+        {
+          "title": "Frequency",
+          "terms": [
+            { "en": "once a day", "es": "una vez al día", "example_es": "Tome este medicamento una vez al día." },
+            { "en": "twice a day", "es": "dos veces al día", "example_es": "Tómelo dos veces al día." },
+            { "en": "every four hours", "es": "cada cuatro horas", "example_es": "Tome el analgésico cada cuatro horas." },
+            { "en": "before meals", "es": "antes de las comidas", "example_es": "Tómelo antes de las comidas." },
+            { "en": "as needed", "es": "según sea necesario", "example_es": "Úselo según sea necesario para el dolor." }
+          ]
+        },
+        {
+          "title": "Instructions",
+          "terms": [
+            { "en": "take with food", "es": "tomar con comida", "example_es": "Debe tomarlo con comida." },
+            { "en": "do not drive", "es": "no conducir", "example_es": "No conduzca después de tomar esto." },
+            { "en": "side effects", "es": "los efectos secundarios", "example_es": "¿Ha tenido efectos secundarios?" },
+            { "en": "refill", "es": "el resurtido", "example_es": "¿Necesita un resurtido de la receta?" },
+            { "en": "prescription", "es": "la receta", "example_es": "Le voy a dar una receta." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "emergencies",
+      "unit": "Emergencies",
+      "unitEs": "Emergencias",
+      "color": "#ff4b4b",
+      "lessons": [
+        {
+          "title": "Urgent Phrases",
+          "terms": [
+            { "en": "emergency", "es": "la emergencia", "example_es": "¡Es una emergencia!" },
+            { "en": "call 911", "es": "llame al 911", "example_es": "Llame al 911 inmediatamente." },
+            { "en": "help", "es": "ayuda", "example_es": "¡Necesito ayuda!" },
+            { "en": "unconscious", "es": "inconsciente", "example_es": "El paciente está inconsciente." },
+            { "en": "not breathing", "es": "no respira", "example_es": "¡No respira!" }
+          ]
+        },
+        {
+          "title": "Critical Conditions",
+          "terms": [
+            { "en": "heart attack", "es": "infarto", "example_es": "Podría ser un infarto." },
+            { "en": "stroke", "es": "derrame cerebral", "example_es": "Los signos indican un derrame cerebral." },
+            { "en": "allergic reaction", "es": "reacción alérgica", "example_es": "Tiene una reacción alérgica severa." },
+            { "en": "seizure", "es": "convulsión", "example_es": "El paciente tuvo una convulsión." },
+            { "en": "choking", "es": "asfixia", "example_es": "El paciente se está ahogando." }
+          ]
+        },
+        {
+          "title": "Emergency Actions",
+          "terms": [
+            { "en": "CPR", "es": "RCP", "example_es": "Necesitamos hacer RCP." },
+            { "en": "stay calm", "es": "mantenga la calma", "example_es": "Mantenga la calma, estamos aquí para ayudarle." },
+            { "en": "do not move", "es": "no se mueva", "example_es": "No se mueva, por favor." },
+            { "en": "ambulance", "es": "la ambulancia", "example_es": "La ambulancia está en camino." },
+            { "en": "bleeding heavily", "es": "sangra mucho", "example_es": "La herida sangra mucho." }
+          ]
+        }
+      ]
+    }
+  ]
+}
